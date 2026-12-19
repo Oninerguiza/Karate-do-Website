@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhilCST Wado Ryu Karate-do Club</title>
+<meta name="description" content="Official website of the PhilCST Wado Ryu Karate-do Club. Discipline, Focus, Respect.">
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="#home">
+    <img class="logo-mark" src="images/logo.png" alt="">
+    <span>PhilCST Wado Ryu Karate-do Club</span>
+  </a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" class="nav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#sensei">Sensei</a>
+    <a href="#officers">Officers</a>
+    <a href="#events">Events</a>
+    <a href="#join">Join</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <img class="hero-logo" src="images/logo.png" alt="PhilCST Wado Ryu Karate-do Club logo">
+      <h1>PhilCST Wado Ryu Karate-do Club</h1>
+      <p class="tagline">Discipline, Focus, Respect.</p>
+      <a class="btn" href="#join">Join the club</a>
+    </div>
+    <aside class="next-event" aria-live="polite">
+      <h2>Next event</h2>
+      <div id="nextEvent"></div>
+    </aside>
+  </section>
+
+  <section class="section" id="about">
+    <h2>About us</h2>
+    <div class="about-grid">
+      <p>We welcome all PhilCST students who are interested in learning Wado Ryu Karate-Do, regardless of their experience or skill level. Our training sessions are held at PhilCST, with schedules announced by the club officers. Students are encouraged to join, learn, and develop discipline, confidence, and self-defense skills through karate.</p>
+      <div>
+        <h3>Our motto</h3>
+        <p>Discipline, Focus, Respect. </p>
+      </div>
+    </div>
+  </section>
+  <section class="section alt" id="sensei">
+    <h2>Our Sensei</h2>
+    <div class="cards" id="senseiList"></div>
+  </section>
+  <section class="section" id="officers">
+    <h2>Officers</h2>
+    <div class="cards" id="officerList"></div>
+  </section>
+
+  <section class="section alt" id="events">
+    <h2>Events and announcements</h2>
+    <div class="cards" id="eventList"></div>
+  </section>
+
+  <section class="section" id="join">
+    <h2>Join the club</h2>
+    <div class="join-grid">
+      <p>Want to train with us? Message us and an officer will reply.</p>
+      <ul class="contact">
+        <li><strong>Email:</strong> <a href="mailto:youremail@example.com">youremail@example.com</a></li>
+        <li><strong>Facebook:</strong> <a href="https://facebook.com/" target="_blank" rel="noopener">Club Facebook page</a></li>
+        <li><strong>Location:</strong> Add your training place here</li>
+      </ul>
+      <a class="btn ghost" id="attendanceLink" href="#">Attendance sign-in</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>&copy; <span id="year"></span> PhilCST Wado Ryu Karate-do Club</p>
+  <p><a href="mailto:youremail@example.com">Email</a> &middot; <a href="https://facebook.com/" target="_blank" rel="noopener">Facebook</a></p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
