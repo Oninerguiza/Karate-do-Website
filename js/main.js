@@ -8,7 +8,7 @@ const sensei = [
 const officers = [
   { name: "Iglesias, Angela S.", position: "President", photo: "" },
   { name: "Manzon, Andrelyn May R.", position: "Internal Vice President", photo: "" },
-  { name: "Ceranardo, Mariel", position: "External Vice President", photo: "" },
+  { name: "Cernardo, Mariel", position: "External Vice President", photo: "" },
   { name: "Erguiza, Nino Eliezer", position: "Logistics", photo: "" }
 ];
 
@@ -20,7 +20,7 @@ const events = [
 ];
 
 // Paste your attendance system sign-in page link here
-const attendanceUrl = "#";
+const attendanceUrl = "https://oninerguiza.github.io/qr-attendance/index.html";
 
 /* ===== CODE BELOW: you don't need to change it ===== */
 const fmt = d => new Date(d + "T00:00:00").toLocaleDateString("en-PH",
